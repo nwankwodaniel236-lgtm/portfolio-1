@@ -34,7 +34,7 @@ document.addEventListener("DOMContentLoaded", () => {
         }
 
         else {
-            feedback.textContent = "Message submitted successfully!";
+            feedback.textContent = "Thank you for reaching out!";
             feedback.style.color = "green";
 
             // Clear all form fields immediately
