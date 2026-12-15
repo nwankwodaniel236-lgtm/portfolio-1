@@ -325,8 +325,8 @@ section{
     display: grid;
     grid-template-columns: repeat(2, 1fr);
     gap: 28px;
-    max-width: 80%;
-    margin-left: 150px;
+    max-width: 100%;
+    Align-items: center;
    
 }
 .project-card{
