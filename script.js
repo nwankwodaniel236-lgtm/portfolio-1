@@ -1,4 +1,4 @@
-document.addEventListener("DOMContentLoaded", () => {
+/*document.addEventListener("DOMContentLoaded", () => {
 
     const form = document.getElementById("contactForm");
 
@@ -48,5 +48,56 @@ document.addEventListener("DOMContentLoaded", () => {
 
     });
 
-});
+});*/
+
+// CONTACT FORM
+const contactForm = document.querySelector("#contact-form");
+
+if (contactForm) {
+
+  contactForm.addEventListener("submit", (event) => {
+
+    event.preventDefault();
+
+    if (!contactForm.reportValidity()) return;
+
+    const formData = new FormData(contactForm);
+
+    const name = formData.get("name").trim();
+    const email = formData.get("email").trim();
+    const interest = formData.get("interest");
+    const message = formData.get("message").trim();
+
+    const subject = encodeURIComponent(
+      `Website enquiry: ${interest}`
+    );
+
+    const body = encodeURIComponent(
+      `Hello Dandila Tech Hub,
+
+My name is ${name}.
+
+Email: ${email}
+
+Service: ${interest}
+
+${message}
+
+Sent from the Dandila Tech Hub website.`
+    );
+
+    // OPEN EMAIL APPLICATION
+    window.location.href =
+      `mailto:dandila.digital@gmail.com?subject=${subject}&body=${body}`;
+
+    const note = document.querySelector("#form-note");
+
+    if (note) {
+      note.textContent =
+        "Your email app should open with your enquiry prepared. Please send it from there.";
+    }
+
+  });
+
+}
 
