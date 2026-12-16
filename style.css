@@ -618,6 +618,12 @@ section{
     margin-left: 35%;
   
 }
+
+#form-note {
+  font-size: 10px;
+  color: #888b91;
+  margin-top: 10px;
+ }
 .form-note{
     font-size: 10px;
     color: var(--muted);
