@@ -41,7 +41,7 @@ img{
     display: block;
 }
 section{
-    padding: 80px 6%;
+    padding: 90px 7%;
 }
 .logo{
     font-size: 25px;
@@ -49,6 +49,7 @@ section{
     color: var(--primary);
     letter-spacing: -1px;
     font-weight: 800;
+    transition: 0.3s;
 }
 .logo:hover{
     color: var(--accent);
@@ -120,7 +121,7 @@ section{
     grid-template-columns: 1.1fr 0.9fr;
     align-items: center;
     gap: 55px;
-    padding: 80px 6%;
+    padding: 90px 7%;
     background-color: #fafafc;
     min-height: 600px;
 }
@@ -223,7 +224,7 @@ section{
 }
 .about-image img{
     width: 100%;
-    height: 510px;
+    height: 508px;
     object-fit: cover;
     border-radius: 10px;
     box-shadow: 0 12px 30px rgba(16, 24, 40, 0.1);
@@ -654,6 +655,7 @@ section{
 }
 .footer-logo{
     color: var(--white);
+    transition: 0.3s;
 }
 .footer-logo:hover{
     color: var(--accent); 
