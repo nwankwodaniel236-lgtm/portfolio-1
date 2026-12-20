@@ -159,6 +159,14 @@ section{
     gap: 14px;
     flex-wrap: wrap;
 }
+.hero-buttons a{
+    display: inline-block;
+    padding: 13px 22px;
+    border-radius: 5px;
+    font-size: 700;
+    transition: 0.3s;
+    cursor: pointer;
+}
 .hero-highlights{
     display: flex;
     gap: 40px;
@@ -504,7 +512,7 @@ section{
     margin-top: 25px;
 }
 .testimonials a{
-     display: inline-block;
+    display: inline-block;
     padding: 13px 22px;
     border-radius: 5px;
     font-size: 700;
@@ -609,17 +617,11 @@ section{
 
 .contact-form button{
     display: inline-block;
-    font-family: inherit;
-    text-align: center;
-    align-item: center;
+    padding: 13px 22px;
     border-radius: 5px;
     font-size: 700;
     transition: 0.3s;
     cursor: pointer;
-    padding: 13px 22px;
-    background: var(--primary);
-    color: var(--white);
-  
 }
 .contact-form button:hover{
     background: var(--accent);
