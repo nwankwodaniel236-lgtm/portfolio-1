@@ -621,7 +621,7 @@ section{
     font-size: 700;
     transition: 0.3s;
     cursor: pointer;
-    margin-right: 10px;
+    width: 100%;
 }
  button:hover{
     background: var(--accent);
@@ -652,8 +652,14 @@ section{
     padding-bottom: 50px;
     margin-top: 0%;
 }
+.footer-logo{
+    background: var(--white);
+    color: var(--primary);
+}
 .footer-logo:hover{
-    color: var(--white);
+    color: var(--primary);
+    background: var(--accent);
+    
 }
 .footer-brand p,
 .footer-connect p{
