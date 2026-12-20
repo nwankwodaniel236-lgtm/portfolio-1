@@ -608,7 +608,7 @@ section{
 }
 
 .contact-form button{
-    width: 50%;
+    display: inline-block;
     font-family: inherit;
     text-align: center;
     align-item: center;
