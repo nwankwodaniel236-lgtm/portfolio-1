@@ -621,7 +621,7 @@ section{
     font-size: 700;
     transition: 0.3s;
     cursor: pointer;
-    position: center;
+    margin-right: 10px;
 }
  button:hover{
     background: var(--accent);
