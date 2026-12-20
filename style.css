@@ -615,15 +615,16 @@ section{
     resize: vertical;
 }
 
-.contact-form button{
+ button{
     display: inline-block;
     padding: 13px 22px;
     border-radius: 5px;
     font-size: 700;
     transition: 0.3s;
     cursor: pointer;
+    width: 100%;
 }
-.contact-form button:hover{
+ button:hover{
     background: var(--accent);
     color: var(--primary);
 }
@@ -682,7 +683,7 @@ section{
     color: var(--accent);
 }
 .footer-connect > a{
-    display: inline-block;
+    display: inline;
     color: var(--primary);
     font-size: 12px;
     margin-top: 15px;
@@ -691,6 +692,7 @@ section{
     border-radius: 4px;
     font-weight: 600;
     background-color: #EEF1F7;
+    transition: 0.3s;
 }
 
 .footer-connect > a:hover{
