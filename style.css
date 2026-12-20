@@ -608,15 +608,22 @@ section{
 }
 
 .contact-form button{
-    width: 30%;
+    width: 50%;
     font-family: inherit;
-    padding: 13px 22px;
+    text-align: center;
+    align-item: center;
     border-radius: 5px;
     font-size: 700;
     transition: 0.3s;
     cursor: pointer;
-    margin-left: 35%;
+    padding: 13px 22px;
+    background: var(--primary);
+    color: var(--white);
   
+}
+.contact-form button:hover{
+    background: var(--accent);
+    color: var(--primary);
 }
 
 #form-note {
