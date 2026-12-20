@@ -616,13 +616,12 @@ section{
 }
 
  button{
-    display: inline-block;
     padding: 13px 22px;
     border-radius: 5px;
     font-size: 700;
     transition: 0.3s;
     cursor: pointer;
-    width: 100%;
+    margin: 50% 50%;
 }
  button:hover{
     background: var(--accent);
@@ -673,7 +672,7 @@ section{
     margin-left: 50px;
 }
 .footer-navigation a{
-    display: block;
+    display: inline;
     color: #B8C0CC;
     font-size: 12px;
     margin-bottom: 9px;
@@ -683,7 +682,7 @@ section{
     color: var(--accent);
 }
 .footer-connect > a{
-    display: inline;
+    display: inline-block;
     color: var(--primary);
     font-size: 12px;
     margin-top: 15px;
