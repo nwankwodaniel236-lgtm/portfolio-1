@@ -653,13 +653,10 @@ section{
     margin-top: 0%;
 }
 .footer-logo{
-    background: var(--white);
-    color: var(--primary);
+    color: var(--white);
 }
 .footer-logo:hover{
-    color: var(--primary);
-    background: var(--accent);
-    
+    color: var(--accent); 
 }
 .footer-brand p,
 .footer-connect p{
