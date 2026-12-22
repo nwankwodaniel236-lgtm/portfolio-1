@@ -901,6 +901,105 @@ section{
     }
 
 }
+/* Form Validation & Channel Selector */
+.field-error {
+  display: block;
+  margin-top: -0.5rem;
+  margin-bottom: 0.75rem;
+  font-size: 0.85rem;
+  color: #dc2626;
+  font-weight: 500;
+}
+
+.field-error[hidden] {
+  display: none;
+}
+
+.input-error {
+  border-color: #dc2626 !important;
+  outline-color: #dc2626;
+}
+
+.input-valid {
+  border-color: #16a34a !important;
+}
+
+.char-counter {
+  display: block;
+  text-align: right;
+  font-size: 0.78rem;
+  opacity: 0.75;
+  margin-top: -0.25rem;
+  margin-bottom: 1rem;
+}
+
+.char-counter--limit {
+  color: #dc2626;
+  font-weight: 600;
+}
+
+.channel-selector {
+  margin: 0.75rem 0 1.15rem;
+}
+
+.channel-selector__label {
+  display: block;
+  font-size: 0.9rem;
+  font-weight: 600;
+  margin-bottom: 0.5rem;
+}
+
+.channel-selector__options {
+  display: flex;
+  gap: 0.75rem;
+  flex-wrap: wrap;
+}
+
+.channel-option {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.45rem;
+  padding: 0.55rem 0.95rem;
+  border: 1px solid rgba(148, 163, 184, 0.5);
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 0.92rem;
+  font-weight: 500;
+  transition: border-color 0.2s ease, background-color 0.2s ease;
+}
+
+.channel-option:has(input:checked) {
+  border-color: #25d366;
+  background-color: rgba(37, 211, 102, 0.1);
+}
+
+.channel-option:has(input[value="email"]:checked) {
+  border-color: #2563eb;
+  background-color: rgba(37, 99, 235, 0.1);
+}
+
+.channel-option input[type="radio"] {
+  accent-color: #25d366;
+  cursor: pointer;
+}
+
+.channel-option input[value="email"] {
+  accent-color: #2563eb;
+}
+
+.form-note--success {
+  color: #16a34a;
+}
+
+.form-note--error {
+  color: #dc2626;
+}
+
+.fallback-link {
+  color: inherit;
+  font-weight: 600;
+  text-decoration: underline;
+}
 
 
 
